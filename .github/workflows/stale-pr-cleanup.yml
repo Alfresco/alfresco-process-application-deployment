@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   stale-pr-cleanup:
-    uses: Alfresco/alfresco-build-tools/.github/workflows/stale-pr-cleanup.yml@ad8cc4176bd3bb67d9dac15a6525a242ad1350ff # v19.18.0
+    uses: Alfresco/alfresco-build-tools/.github/workflows/stale-pr-cleanup.yml@4830389c264afb68f5a973a080492f9670abda96 # v19.20.0
